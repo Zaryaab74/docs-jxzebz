@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://handbook-dsq5au.hartawin.space/sitemap.xml
